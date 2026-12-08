@@ -11,7 +11,7 @@ jobs:
         env:
           POSTGRES_USER: postgres
           POSTGRES_PASSWORD: 5432
-          POSTGRES_DB: assignment2
+          POSTGRES_DB: ecommerce_test
         ports:
           - 5432:5432
         options: >-
@@ -25,7 +25,7 @@ jobs:
       DB_PORT: 5432
       DB_USER: postgres
       DB_PASSWORD: 5432
-      DB_NAME: assignment2
+      DB_NAME: ecommerce_test
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
